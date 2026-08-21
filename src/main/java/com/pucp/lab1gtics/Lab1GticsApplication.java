@@ -9,6 +9,7 @@ public class Lab1GticsApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(Lab1GticsApplication.class, args);
 		system.out.prinln("Hola mundo");
+		system.out.println("Hola mundo 2");
 	}
 
 }
